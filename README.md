@@ -6,9 +6,7 @@
 **I'm String S.**
 
 - 🔭 I’m currently working in China
-- 🌱 I’m currently learning **Japanese**
-- 💬 Ask me about Python、Java、C/C++, Spring Boot
-- ⚡ Hobby: 🏸、💻、🎮
+- ⚡ Hobby: 🏸、💻
 
 
 | ACG Life | Steam Status | Most Used Languages |
